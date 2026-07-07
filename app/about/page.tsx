@@ -12,7 +12,7 @@ export default function AboutPage() {
               <b>ABOUT</b>
               {" // field notes \u2500\u2500\u2510"}
             </span>
-            <h2 className="sec-title">cat about.txt</h2>
+            <h2 className="sec-title">About Me</h2>
           </div>
 
           <div className="about-grid">

@@ -21,7 +21,7 @@ export default function ProjectsPage() {
           </span>
           <h2 className="sec-title">Things I&apos;ve built</h2>
           <p className="sec-intro">
-            I&apos;m not tied to frontend or backend &mdash; I go wherever the
+            I&apos;m not tied to frontend or backend. I go wherever the
             interesting problem is. The throughline: each of these started as a
             puzzle I wanted to figure out.
           </p>

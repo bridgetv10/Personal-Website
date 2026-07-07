@@ -19,14 +19,16 @@ export default function NowPage() {
           <div className="sec-head">
             <span className="sec-label">
               {"\u250C\u2500\u2500 "}
-              <b>NOW</b>
+              <b>What's Up?</b>
               {" // the living room \u2500\u2500\u2510"}
             </span>
-            <h2 className="sec-title">Currently</h2>
+            <h2 className="sec-title">What's up with me rn?</h2>
             <p className="sec-intro">
-              A snapshot of right now &mdash; in the spirit of the old personal
-              web, where a homepage was a place you kept, not just a resume you
-              posted. Everything here rotates whenever the mood does.
+              A little snapshot of what is going on in my life right now. In the spirit 
+              of the old web where websites were highly customized and personal, 
+              this page is a place to share what I'm currently into, working on, 
+              or thinking about. Updated when I feel like it, so check back every 
+              once in a while to see what's new.
             </p>
           </div>
 

@@ -118,12 +118,12 @@ export const stats = [
 
 // The /now page. Update whenever the mood rotates.
 export const currently = {
-  updated: "[MONTH DAY, YEAR]",
+  updated: "July 7 2026",
   items: [
     {
       label: "album on repeat",
       title: "you seem pretty sad for a girl so in love",
-      note: "Olivia Rodrigo \u2014 Honeslty how could you not love this one?",
+      note: "Olivia Rodrigo \nHoneslty how could you not love this one?",
       icon: "\u266B",
     },
     {
