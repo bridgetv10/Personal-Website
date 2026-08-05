@@ -15,7 +15,7 @@ export default function Home() {
         <Yucca />
         <div className="wrap">
           <p className="prompt-line">
-            <span className="ps1">bridget@bvos</span>:~$ whoami{" "}
+            <span className="ps1">bridget</span>:whoami{" "}
             <span className="cursor" aria-hidden="true" />
           </p>
           <h1>
