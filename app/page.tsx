@@ -25,16 +25,15 @@ export default function Home() {
           <p className="lede">
             Software engineer from Santa Fe, New Mexico &mdash; recent CS grad
             from Occidental College. The same part of my brain that loves
-            Rubik&apos;s cubes and brain teasers is the part that loves writing
-            code: turn it over, find the pattern, don&apos;t put it down until
-            it clicks.
+            Rubik&apos;s cubes, brain teasers, and rock climbing is the same part that loves writing
+            code: solve problems, build things, and learn quickly.
           </p>
           <div className="hero-actions">
             <Link href="/projects" className="btn">
-              ls projects/
+              projects
             </Link>
             <Link href="/about" className="btn ghost">
-              cat about.txt
+              about
             </Link>
           </div>
           <p className="loc-line">
@@ -53,7 +52,7 @@ export default function Home() {
                 <b>STATS</b>
                 {" // pulled from real projects \u2500\u2500\u2510"}
               </span>
-              <h2 className="sec-title">Numbers with stories behind them</h2>
+              <h2 className="sec-title">Fun Numbers</h2>
             </div>
           </Reveal>
           <Reveal delay={0.08}>
@@ -78,7 +77,7 @@ export default function Home() {
               <h2 className="sec-title">Featured projects</h2>
               <p className="sec-intro">
                 From PyTorch models to Arduino wiring to a bot with music
-                opinions. <Link href="/projects">All five are here &rarr;</Link>
+                opinions. <Link href="/projects">All projects live here &rarr;</Link>
               </p>
             </div>
           </Reveal>

@@ -22,7 +22,7 @@ export default function NowPage() {
               <b>What's Up?</b>
               {" // the living room \u2500\u2500\u2510"}
             </span>
-            <h2 className="sec-title">What's up with me rn?</h2>
+            <h2 className="sec-title">What's up with me right now?</h2>
             <p className="sec-intro">
               A little snapshot of what is going on in my life right now. In the spirit 
               of the old web where websites were highly customized and personal, 

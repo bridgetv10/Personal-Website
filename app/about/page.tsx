@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import { identity, interests } from "@/lib/data";
 
@@ -17,10 +18,13 @@ export default function AboutPage() {
 
           <div className="about-grid">
             <div className="portrait">
-              [your photo here]
-              <br />
-              <br />
-              ideally somewhere outside &mdash; a trail, a crag, a summit
+              <Image
+                src="/MePic.jpeg"
+                alt="Bridget Valdez outdoors"
+                fill
+                className="portrait-img"
+                sizes="(max-width: 820px) 300px, 300px"
+              />
             </div>
 
             <div className="about-body">
@@ -40,7 +44,11 @@ export default function AboutPage() {
                 class, I recognized the feeling immediately &mdash; the same
                 itch, the same satisfaction when a stuck thing finally turns.
                 Programming is just puzzles where you also get to build the
-                solution.
+                solution. I've also always been the creative type. I loved 
+                playing music, drawing, telling stories and I think that 
+                coding allows me to still be creative while also being logical and analytical. 
+                I get to build things that are both functional and elegant, and I love
+                the challenge of finding that balance.
               </p>
               <p>
                 I&apos;m not committed to frontend or backend, and I like it
@@ -48,13 +56,7 @@ export default function AboutPage() {
                 recommenders to Arduino hardware to data pipelines, and the
                 constant is that I love the algorithms underneath &mdash; the
                 part where you figure out <em>how</em> a thing should work
-                before you make it work. I ask &quot;wait, but why does that
-                work?&quot; more than is probably polite.
-              </p>
-              <p className="dim">
-                [OPTIONAL: a sentence or two more &mdash; a class that changed
-                how you think, a favorite spot in NM, anything that feels like
-                you.]
+                before you make it work.
               </p>
               <p>
                 When I&apos;m not at a keyboard, I&apos;m outside. Climbing,

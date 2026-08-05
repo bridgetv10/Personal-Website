@@ -539,7 +539,7 @@ h2.sec-title {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 1rem;
+  padding: 0;                 /* changed from 1rem */
   font-family: var(--font-mono);
   font-size: 0.7rem;
   letter-spacing: 0.04em;
@@ -547,6 +547,13 @@ h2.sec-title {
   color: var(--muted);
   position: sticky;
   top: calc(var(--header-h) + 24px);
+  overflow: hidden;           /* added */
+}
+
+.portrait-img {
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius);
 }
 
 .about-body p { margin: 0 0 1.15rem; font-size: 1.02rem; }

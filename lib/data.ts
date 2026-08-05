@@ -1,6 +1,5 @@
 // ============================================================
 // ALL SITE CONTENT LIVES HERE.
-// Fill in the [PLACEHOLDERS], and the whole site updates.
 // ============================================================
 
 export const identity = {
@@ -11,7 +10,7 @@ export const identity = {
   email: "bridgetvaldez10@gmail.com",
   github: "https://github.com/bridgetv10",
   linkedin: "https://www.linkedin.com/in/bridget-valdez-nm/",
-  resumeUrl: "[LINK TO YOUR RESUME PDF]",
+  resumeUrl: "/BValdezResume.pdf",
   // The typewriter in the hero cycles through these:
   roles: [
     "software engineer",
@@ -19,7 +18,6 @@ export const identity = {
     "algorithm enjoyer",
     "v6? climber",
     "professional album reviewer",
-    "novice kendama player",
     "dirt bike pro",
     "hiking buddy" 
   ],
@@ -47,7 +45,7 @@ export const projects: Project[] = [
     meta: "senior project",
     description:
       "A music recommender built to push you out of your comfort zone, not deeper into it. Neural collaborative filtering in PyTorch (matrix factorization + a multi-layer perceptron) learns listening patterns from Last.fm data across 17K+ artists, while a TF-IDF pipeline over 11K+ user tags handles the content side. The fun part: an exploration dial that trades safe picks for genuine discovery.",
-    tags: ["python", "pytorch", "machine-learning"],
+    tags: ["python", "pytorch", "machine-learning", "neural-networks", "recommendation-systems"],
     links: [{ label: "code", url: "https://github.com/bridgetv10/Hybrid-Recommendation-System" }],
     featured: true,
   },
@@ -128,14 +126,14 @@ export const currently = {
     },
     {
       label: "last watched & loved",
-      title: "Before Sunrise",
-      note: "A top 5 for me.",
+      title: "The Odyssey",
+      note: "Longgg but worth it.",
       icon: "\u25B6",
     },
     {
       label: "reading",
-      title: "[BOOK TITLE]",
-      note: "[Author] \u2014 [how it's going]",
+      title: "Attention Is All You Need",
+      note: "The original transformer paper. I read it for fun, and it was fun.",
       icon: "\u270E",
     },
     {
@@ -146,8 +144,8 @@ export const currently = {
     },
     {
       label: "last trail",
-      title: "Yosemite",
-      note: "[Yosemite bro just wow \u2014 already want to go back...]",
+      title: "Tesuque Peak Trail",
+      note: "Definitely for mountain bikes but the views were still gorgeous!",
       icon: "\u25B2",
     },
     {
