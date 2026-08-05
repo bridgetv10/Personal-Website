@@ -40,7 +40,7 @@ export default function AboutPage() {
               <p>
                 The honest origin story of me and code: puzzles. I&apos;ve
                 always been the person with a Rubik&apos;s cube in her backpack
-                and a brain-teaser toy on her desk. When I took my first CS
+                and various brain-teaser toys on her desk. When I took my first CS
                 class, I recognized the feeling immediately &mdash; the same
                 itch, the same satisfaction when a stuck thing finally turns.
                 Programming is just puzzles where you also get to build the
@@ -56,12 +56,17 @@ export default function AboutPage() {
                 recommenders to Arduino hardware to data pipelines, and the
                 constant is that I love the algorithms underneath &mdash; the
                 part where you figure out <em>how</em> a thing should work
-                before you make it work.
+                before you make it work. I also love learning. So staying dynamic 
+                in my coding interests allows me to continuing exploring.
               </p>
               <p>
-                When I&apos;m not at a keyboard, I&apos;m outside. Climbing,
-                hiking, trail running &mdash; anything that gets me up high
-                with a view. And there is almost always music playing.
+                When I'm not at a keyboard, I'm trying my best to be outside — rock 
+                climbing, hiking, throwing a ball with friends, or just sitting at 
+                the park. I like the change of pace it gives me, and I'm always up 
+                for trying something new. Music is the same way for me — I try to 
+                listen to as much as I can and I'm always exploring, whether it's a 
+                new artist or a new trail. I also do my best to keep up with whatever 
+                sport season is happening, because there's always something worth watching.
               </p>
             </div>
           </div>
